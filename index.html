@@ -1,0 +1,37 @@
+ <!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>я дурак</title>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background: linear-gradient(135deg, #fbc531, #e84118);
+            font-family: Arial, sans-serif;
+            margin: 0;
+        }
+        .card {
+            background: white;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+            text-align: center;
+            transform: scale(0.9);
+            animation: pop 1s forwards;
+        }
+        @keyframes pop {
+            to { transform: scale(1); }
+        }
+        h1 { color: #e84118; }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h1>а дуракам везет</h1>
+        <p>вот и повезло встретить тебя🤍</p>
+    </div>
+</body>
+</html>
